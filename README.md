@@ -494,6 +494,7 @@ Location-based services and mapping tools. Enables AI models to work with geogra
 
 Tools for creating and editing marketing content, working with web meta data, product positioning, and editing guides.
 
+- [Lead Scorer MCP](https://github.com/nymphar-ai/lead-scorer-plugin) ☁️ - Monitor market posts and comments, schedule approved LinkedIn content, score prospects, and track B2B sales opportunities through closing. The [hosted MCP server](https://lead-scorer.com/docs/mcp) uses OAuth over Streamable HTTP. Standard MCP access is available on the free plan.
 - [Open Strategy Partners Marketing Tools](https://github.com/open-strategy-partners/osp_marketing_tools) 🐍 🏠 - A suite of marketing tools from Open Strategy Partners including writing style, editing codes, and product marketing value map creation.
 
 ### 📊 <a name="monitoring"></a>Monitoring
